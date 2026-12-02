@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabella Risultati</title>
+</head>
+<body>
+    <h1>Dati Anagrafici Registrati</h1>
+
+    <table border="1" id="tabella">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Cognome</th>
+                <th>Età</th>
+                <th>Sesso</th>
+                <th>Indirizzo</th>
+                <th>Città</th>
+                <th>Provincia</th>
+                <th>Sport</th>
+                <th>Commenti</th>
+            </tr>
+        </thead>
+        <tbody id="risultato">
+        </tbody>
+    </table>
+
+    <br>
+    <a href="index.html"><button type="button">Aggiungi un altro utente</button></a>
+    <a href="risultato.html" onclick="localStorage.removeItem('righeTabella')"><button type="button">Svuota tabella</button></a>
+
+    <script src="risultato.js"></script>
+</body>
+</html>
